@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Gradient Boosting,0.9738,0.9812,0.5097,0.6709
+Random Forest,0.9716,0.9029,0.513,0.6542
+Decision Tree,0.9524,0.5433,0.5768,0.5596
+K-Nearest Neighbors,0.9626,0.7862,0.3939,0.5249
+Logistic Regression,0.9624,0.7889,0.3842,0.5167
+Support Vector Machine,0.9652,0.9559,0.3517,0.5142
+Naive Bayes,0.9079,0.2622,0.4177,0.3222
